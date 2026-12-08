@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
-import { BrowserRouter, Link, NavLink, Route, Routes } from 'react-router-dom';
+import { HashRouter, Link, NavLink, Route, Routes } from 'react-router-dom';
 import './styles.css';
 
 const Arrow = () => <span className="arrow" aria-hidden="true">→</span>;
@@ -278,7 +278,7 @@ function App() {
 }
 
 createRoot(document.getElementById('root')).render(
-  <BrowserRouter basename="/dzirelabs">
+  <HashRouter>
     <App />
   </BrowserRouter>
 );
