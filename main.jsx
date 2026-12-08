@@ -277,4 +277,8 @@ function App() {
   return <><Header /><main><Routes><Route path="/" element={<HomePage />} /><Route path="/services" element={<ServicesPage />} /><Route path="/work" element={<WorkPage />} /><Route path="/process" element={<ProcessPage />} /><Route path="/about" element={<AboutPage />} /><Route path="/careers" element={<CareersPage />} /><Route path="/contact" element={<ContactPage />} /><Route path="*" element={<HomePage />} /></Routes></main><Footer /></>;
 }
 
-createRoot(document.getElementById('root')).render(<BrowserRouter><App /></BrowserRouter>);
+createRoot(document.getElementById('root')).render(
+  <BrowserRouter basename="/dzirelabs">
+    <App />
+  </BrowserRouter>
+);
